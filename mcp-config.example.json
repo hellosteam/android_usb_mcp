@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "android-usb": {
+      "command": "C:/path/to/android_usb_mcp/.venv/Scripts/python.exe",
+      "args": ["C:/path/to/android_usb_mcp/server.py"]
+    }
+  }
+}

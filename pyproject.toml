@@ -1,0 +1,26 @@
+[project]
+name = "android-usb-mcp"
+version = "0.2.0"
+description = "Local stdio MCP server for controlling USB-connected Android devices via ADB"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anyio>=4.4,<5",
+    "mcp>=2.4,<3",
+    "pillow>=11.3,<14",
+    "pydantic>=2.11,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/hellosteam/android_usb_mcp"
+Issues = "https://github.com/hellosteam/android_usb_mcp/issues"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.14"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+extend-select = ["I"]

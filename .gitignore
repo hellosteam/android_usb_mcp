@@ -1,0 +1,26 @@
+.venv/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.log
+.runtime/
+
+# Machine-specific MCP settings, local editor state and debugging data
+mcp-config.json
+mcp-config.local*.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.key
+*.pem
+adbkey*
+screenshots/
+recordings/
+build/
+dist/
+.coverage
+htmlcov/

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.dex binary
+*.zip binary
+*.png binary
+*.jpg binary
+# Preserve the license byte-for-byte as shipped in the upstream archive.
+vendor/LICENSE-scrcpy.txt -text whitespace=-blank-at-eof
